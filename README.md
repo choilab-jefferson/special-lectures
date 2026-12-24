@@ -1,17 +1,14 @@
 # special-lectures
 
-## Special Lectures: AI & Quantum Computing in Radiation Oncology
+Independent hands-on Google Colab labs accompanying two separate public lectures by **Wookjin Choi, Ph.D.**
 
-Hands-on Google Colab labs accompanying the public Special Lectures by **Wookjin Choi, Ph.D.**
-
-- **Lecture Notes (Theory):** [https://qradiomics.com/courses/special-lectures/](https://qradiomics.com/courses/special-lectures/)
 - **License:** MIT (code) / CC BY 4.0 (text)
 - **Copyright Notice:** 100% newly authored public content. No confidential data, patient images, or third-party graphics.
 
-| Lab | What you test | Open in Colab |
+| Lecture | Colab Lab | Lecture Notes |
 |---|---|---|
-| [Lab 1. AI Calibration & Safety](Lab01_AI_Calibration_and_Safety.ipynb) | Reliability curves, Brier score, ROC-AUC | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/special-lectures/blob/main/Lab01_AI_Calibration_and_Safety.ipynb) |
-| [Lab 2. Qubits, Interference & Toy QUBO](Lab02_Quantum_Superposition_and_QUBO.ipynb) | Hadamard gate, $H^2=I$, 4-beam QUBO (pure NumPy) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/special-lectures/blob/main/Lab02_Quantum_Superposition_and_QUBO.ipynb) |
+| **AI in Radiation Oncology** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/special-lectures/blob/main/AI_Calibration_and_Safety.ipynb) ([`AI_Calibration_and_Safety.ipynb`](AI_Calibration_and_Safety.ipynb)) | [qradiomics.com/courses/ai-in-radiation-oncology/](https://qradiomics.com/courses/ai-in-radiation-oncology/) |
+| **Bridging AI and Quantum Computing for Precision Radiotherapy** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/special-lectures/blob/main/Quantum_Superposition_and_QUBO.ipynb) ([`Quantum_Superposition_and_QUBO.ipynb`](Quantum_Superposition_and_QUBO.ipynb)) | [qradiomics.com/courses/quantum-computing-radiotherapy/](https://qradiomics.com/courses/quantum-computing-radiotherapy/) |
 
 Local execution:
 
