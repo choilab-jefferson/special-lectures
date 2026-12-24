@@ -3,7 +3,6 @@
 Independent hands-on Google Colab labs accompanying two separate public lectures by **Wookjin Choi, Ph.D.**
 
 - **License:** MIT (code) / CC BY 4.0 (text)
-- **Copyright Notice:** 100% newly authored public content. No confidential data, patient images, or third-party graphics.
 
 | Lecture | Colab Lab | Lecture Notes |
 |---|---|---|
