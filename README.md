@@ -22,7 +22,7 @@ Lecture notes: [qradiomics.com/courses/quantum-computing-radiotherapy/](https://
 
 | Lab | Notebook | Focus |
 |---|---|---|
-| **Quantum Lab** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/special-lectures/blob/main/Quantum_Superposition_and_QUBO.ipynb) ([`Quantum_Superposition_and_QUBO.ipynb`](Quantum_Superposition_and_QUBO.ipynb)) | Hadamard interference ($H^2=I$) and pure-NumPy 4-beam QUBO |
+| **Quantum Lab** | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/special-lectures/blob/main/Quantum_Superposition_and_QUBO.ipynb) ([`Quantum_Superposition_and_QUBO.ipynb`](Quantum_Superposition_and_QUBO.ipynb)) | Phase interference ($H R_z(\phi) H$), NISQ depolarizing noise, and 8-beam radiotherapy QUBO (Exact vs Simulated Annealing vs Greedy) |
 
 ## Local Execution
 
